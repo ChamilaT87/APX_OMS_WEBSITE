@@ -3,202 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#032542">
-  <meta name="description" content="APX-OMS (Advanced Planning matriX · Operations Management Suite) — a modular apparel enterprise platform in development. A complete clickable prototype now covers all seven domains, from enquiry to shipment.">
+  <meta name="theme-color" content="#021a30">
+  <meta name="description" content="APX_OMS (Advanced Planning matriX · Operations Management Suite): apparel operations software from buyer PO to shipped carton. A working prototype in real code covers all seven domains. In development, not yet commercially available.">
   <meta name="author" content="Chamila T. Gamage">
   <meta name="color-scheme" content="light">
-  <title>APX-OMS | Apparel operations, connected.</title>
-  <link rel="icon" type="image/svg+xml" href="assets/apx-oms-mark.svg">
-  <link rel="preload" as="image" href="assets/apx-oms-factory-concept.webp">
+  <title>APX_OMS | Buyer PO to shipped carton, in one system</title>
+  <link rel="icon" type="image/svg+xml" href="assets/apx-mark.svg">
+  <link rel="preload" as="image" href="assets/screens/control-center.webp">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar" id="top">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="APX-OMS homepage">
-        <img src="assets/apx-oms-mark.svg" alt="" width="38" height="38">
-        <span class="brand-copy"><strong>APX-OMS</strong><small>Operations, optimized.</small></span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav" id="site-nav" aria-label="Main navigation">
-        <a href="#platform">Platform</a>
-        <a href="#prototype">Prototype</a>
-        <a href="#operating-model">Operating model</a>
-        <a href="#architecture">Architecture</a>
-        <a href="#status">Progress</a>
-        <a class="nav-cta" href="#roadmap">Explore roadmap <span aria-hidden="true">↗</span></a>
-      </nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Top bar: sits on the dark hero, turns solid once the page scrolls. -->
+<header class="topbar" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="APX_OMS homepage"><span class="mark"><img src="assets/apx-mark.svg" alt="" width="26" height="26"></span><span><strong>APX_OMS</strong></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="#story">One order</a><a href="#screens">Screens</a><a href="#roles">Who uses it</a><a href="#domains">Modules</a><a href="#inside">Inside</a><a href="#roadmap">Roadmap</a>
+      <a class="nav-cta" href="#screens">See it running</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- Hero: real screens from the prototype, stacked, moving gently with the pointer. -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      
+      <h1 id="hero-title">Buyer PO to shipped carton.<br><span>One system.</span></h1>
+      <p class="hero-lede">APX_OMS is apparel operations software built by people who have run the floor. Orders, planning, materials, cutting, sewing, quality and shipping on one set of records, so every department works to the same plan.</p>
+      <div class="hero-actions"><a class="btn btn-solid" href="#story">Follow one order</a><a class="btn btn-ghost" href="#screens">Browse 24 screens</a></div>
+      <p class="hero-note">In development · Not yet commercially available · Screens show fictional “Example” data</p>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-image" role="img" aria-label="Illustrative apparel manufacturing floor with sewing machines and folded garments; no people are depicted"></div>
-      <div class="hero-screen" aria-hidden="true"></div>
-      <div class="wrap hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow hero-brow"><span class="brow-line"></span> APPAREL ENTERPRISE SOFTWARE <span class="eyebrow-tail">/ IN DEVELOPMENT</span></div>
-          <h1 id="hero-title">One operating model.<br><em>Every critical handoff.</em></h1>
-          <p class="hero-lead">From the first commercial commitment to the factory floor, APX-OMS is being designed to connect the decisions, people and processes behind apparel manufacturing.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#platform">Explore the platform <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#prototype">See the prototype <span aria-hidden="true">→</span></a>
-          </div>
-          <div class="hero-note"><span class="note-dot" aria-hidden="true"></span> Clickable prototype across all seven domains · Production build follows · Not yet commercially available</div>
-        </div>
-        <div class="hero-aside" aria-label="Product vision">
-          <div class="aside-top"><span>APX-OMS</span><span>01 / 06</span></div>
-          <div class="aside-rule"></div>
-          <p>Commercial intelligence.<br>Operational control.<br>Factory execution.</p>
-          <div class="aside-bottom"><span>Governed by design</span><span aria-hidden="true">↘</span></div>
-        </div>
-      </div>
-      <div class="photo-credit">Illustrative rendering — not an actual factory</div>
-    </section>
-
-    <section class="status-ribbon" aria-label="Product status">
-      <div class="wrap ribbon-grid">
-        <span><i class="mini-square" aria-hidden="true"></i> THE PROTOTYPE IS TAKING SHAPE</span>
-        <span>07 <small>domains in the prototype</small></span>
-        <span>106 <small>automated test pages passing</small></span>
-        <span>1,290+ <small>guided test steps walked</small></span>
-        <a href="#status">Verification scope <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="section section-platform" id="platform" aria-labelledby="platform-heading">
-      <div class="wrap">
-        <div class="section-intro">
-          <div class="section-kicker"><span class="kicker-number">01</span> THE PLATFORM</div>
-          <div class="section-copy">
-            <h2 id="platform-heading">Built around how<br><span>apparel really operates.</span></h2>
-            <p>APX-OMS is designed around seven first-class domains: ERP, MES, APS/PPC, CRM, HRM, PLM (Product Lifecycle Management) and Finance. Each is now worked out screen by screen in a clickable prototype with sample data; PLM covers controlled product definition, technical revisions and product release, and Finance includes financial accounting and controlling (FI/CO). The prototype defines the product; it is not production software.</p>
-          </div>
-        </div>
-        <div class="modules">
-          <article class="module featured">
-            <div class="module-top"><span class="module-label">01 / CORE ENTERPRISE</span><span class="glyph" aria-hidden="true">▦</span></div>
-            <h3>ERP</h3><p>Commercial records, product foundations, material control and connected enterprise operations.</p><div class="module-bottom">Enterprise Resource Planning <span>In prototype</span></div>
-          </article>
-          <article class="module">
-            <div class="module-top"><span class="module-label">02 / EXECUTION</span><span class="glyph" aria-hidden="true">◇</span></div>
-            <h3>MES</h3><p>Shop-floor execution, work in progress, quality evidence and traceability at the source.</p><div class="module-bottom">Manufacturing Execution <span>In prototype</span></div>
-          </article>
-          <article class="module">
-            <div class="module-top"><span class="module-label">03 / PLANNING</span><span class="glyph" aria-hidden="true">⌁</span></div>
-            <h3>APS / PPC</h3><p>Demand allocation, capacity visibility, production plans and manufacturing handoffs.</p><div class="module-bottom">Advanced Planning &amp; Control <span>In prototype</span></div>
-          </article>
-          <article class="module">
-            <div class="module-top"><span class="module-label">04 / RELATIONSHIPS</span><span class="glyph" aria-hidden="true">◎</span></div>
-            <h3>CRM</h3><p>Customer relationships and commercial collaboration with accountable ownership.</p><div class="module-bottom">Customer Relationship Management <span>In prototype</span></div>
-          </article>
-          <article class="module">
-            <div class="module-top"><span class="module-label">05 / PEOPLE</span><span class="glyph" aria-hidden="true">✳</span></div>
-            <h3>HRM</h3><p>Workforce identities, organizational structures and governed people processes.</p><div class="module-bottom">Human Resource Management <span>In prototype</span></div>
-          </article>
-          <article class="module">
-            <div class="module-top"><span class="module-label">06 / FINANCE</span><span class="glyph" aria-hidden="true">▤</span></div>
-            <h3>FICO</h3><p>Planned Finance domain scope includes financial accounting and controlling (FI/CO), manufacturing costing, budgeting, reporting and governed financial controls.</p><div class="module-bottom">Financial Accounting &amp; Controlling <span>In prototype</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="section gallery-section" id="prototype" aria-labelledby="prototype-heading">
-      <div class="wrap">
-        <div class="section-intro">
-          <div class="section-kicker"><span class="kicker-number">02</span> INSIDE THE PROTOTYPE</div>
-          <div class="section-copy">
-            <h2 id="prototype-heading">Every screen designed<br><span>before a line of production code.</span></h2>
-            <p>A few screens from the current clickable prototype. Every record shown is sample data for fictional "Example" companies. Screens can still change before release.</p>
-          </div>
-        </div>
-        <div class="gallery">
-          <figure><a href="assets/screens/line-plan.webp" target="_blank" rel="noopener"><img src="assets/screens/line-plan.webp" alt="Line plan board: sewing lines over four weeks, each order strip coloured by delivery status, with load and at-risk counts" loading="lazy" width="2049" height="1152"></a><figcaption><b>Line plan</b> One approved plan per factory: load against capacity, orders that will miss ex-factory, kits not ready.</figcaption></figure>
-          <figure><a href="assets/screens/control-center.webp" target="_blank" rel="noopener"><img src="assets/screens/control-center.webp" alt="Control Center with key figures for delivery, quality and production" loading="lazy" width="2049" height="1152"></a><figcaption><b>Control Center</b> The numbers that matter for each role, against the company's own targets.</figcaption></figure>
-          <figure><a href="assets/screens/sales-order.webp" target="_blank" rel="noopener"><img src="assets/screens/sales-order.webp" alt="Sales order record with customer, commercial and delivery details, sizes and approvals" loading="lazy" width="2049" height="1152"></a><figcaption><b>Sales order</b> One record from buyer PO to delivery commitment, with margin, plan and every approval.</figcaption></figure>
-          <figure><a href="assets/screens/cut-kit.webp" target="_blank" rel="noopener"><img src="assets/screens/cut-kit.webp" alt="Cut kit worklist with key figures and strips that are short of material" loading="lazy" width="2049" height="1152"></a><figcaption><b>Cut kit</b> Is everything ready to cut? Materials, trims and approvals checked before the cutting table.</figcaption></figure>
-          <figure><a href="assets/screens/line-tv.webp" target="_blank" rel="noopener"><img src="assets/screens/line-tv.webp" alt="Line TV showing pieces passed against target, efficiency and defects per hundred units" loading="lazy" width="2049" height="1152"></a><figcaption><b>Line TV</b> The sewing line's own screen: output against target, efficiency and quality, hour by hour.</figcaption></figure>
-          <figure><a href="assets/screens/final-audit.webp" target="_blank" rel="noopener"><img src="assets/screens/final-audit.webp" alt="Final audit list of lots with sampling plans and results" loading="lazy" width="2049" height="1152"></a><figcaption><b>Final audit</b> Lots sampled by the buyer's sampling plan; a pass releases the shipment.</figcaption></figure>
-        </div>
-        <p class="gallery-note">Prototype · sample data · December 2026</p>
-      </div>
-    </section>
-
-    <section class="section model-section" id="operating-model" aria-labelledby="model-heading">
-      <div class="wrap">
-        <div class="section-kicker light"><span class="kicker-number">03</span> CONNECTED OPERATING MODEL</div>
-        <div class="model-head"><h2 id="model-heading">From commitment<br>to completion.</h2><p>The approved design separates business authority from execution—so that each handoff has a defined purpose and owner. This illustrates the intended end-to-end model.</p></div>
-        <ol class="flow">
-          <li><span class="flow-number">01</span><strong>Commercial</strong><p>Order commitments &amp; delivery terms</p></li>
-          <li><span class="flow-number">02</span><strong>Product</strong><p>Controlled technical definition &amp; release</p></li>
-          <li><span class="flow-number">03</span><strong>Planning</strong><p>Demand allocation &amp; resource loading</p></li>
-          <li><span class="flow-number">04</span><strong>Manufacturing</strong><p>Orders, execution &amp; quality gates</p></li>
-          <li><span class="flow-number">05</span><strong>Logistics</strong><p>Packout, shipping &amp; handoff</p></li>
-        </ol>
-        <div class="model-foot"><span>CONTROLLED HANDOFFS</span><span>TRACEABLE DECISIONS</span><span>MODULAR DOMAINS</span></div>
-      </div>
-    </section>
-
-    <section class="section architecture-section" id="architecture" aria-labelledby="architecture-heading">
-      <div class="wrap architecture-grid">
-        <div class="architecture-title"><div class="section-kicker"><span class="kicker-number">04</span> ARCHITECTURE</div><h2 id="architecture-heading">Enterprise discipline<br><span>from day one.</span></h2><p>The approved architecture defines seven first-class domains—ERP, MES, APS/PPC, CRM, HRM, PLM and Finance—with governed responsibilities and cross-domain handoffs. The six-card presentation does not define domain boundaries. This describes intended architecture, not completed business workflows.</p></div>
-        <div class="principles">
-          <div><span class="principle-id">01</span><div><h3>Organization-aware isolation</h3><p>Explicit tenancy and membership boundaries.</p></div></div>
-          <div><span class="principle-id">02</span><div><h3>Capability-based authorization</h3><p>Governed responsibilities instead of unrestricted roles.</p></div></div>
-          <div><span class="principle-id">03</span><div><h3>Version-controlled product definition</h3><p>Technical revisions are managed separately from manufacturing release.</p></div></div>
-          <div><span class="principle-id">04</span><div><h3>Planning and execution separation</h3><p>Allocation, manufacturing orders and shop-floor events have distinct authority.</p></div></div>
-          <div><span class="principle-id">05</span><div><h3>Evidence and auditability</h3><p>Critical changes are designed to be traceable and reviewable.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section proof-section" id="status" aria-labelledby="status-heading">
-      <div class="wrap">
-        <div class="proof-top"><div><div class="section-kicker"><span class="kicker-number">05</span> WHERE WE ARE</div><h2 id="status-heading">A complete prototype first.<br><span>Not a launch claim.</span></h2></div><p>The product is defined in a clickable prototype with sample data, checked by automated tests, guided walk-throughs and independent reviews. It is not production software and holds no customer data.</p></div>
-        <div class="proof-grid">
-          <div class="proof-item"><span class="proof-value">106<span>/106</span></span><strong>Automated test pages</strong><p>Every prototype build passes the full set before it is accepted.</p></div>
-          <div class="proof-item"><span class="proof-value">1,290<span>+</span></span><strong>Guided test steps</strong><p>Walk-throughs of real work, from company set-up to shipping, run on every build.</p></div>
-          <div class="proof-item proof-governance"><span class="governance-mark">UAT</span><strong>Owner testing in progress</strong><p>Each module is tested hands-on before the prototype is frozen.</p></div>
-        </div>
-        <p class="footnote">Evidence scope: the local clickable prototype with sample data, December 2026. The production build starts after the prototype is frozen. No production readiness or certification is implied.</p>
-      </div>
-    </section>
-
-    <section class="section roadmap-section" id="roadmap" aria-labelledby="roadmap-heading">
-      <div class="wrap roadmap-grid">
-        <div class="roadmap-heading"><div class="section-kicker light"><span class="kicker-number">06</span> THE ROAD AHEAD</div><h2 id="roadmap-heading">Prototype first.<br>Then build it right.</h2><p>Every screen and rule is agreed in the prototype before production code is written—so the real build follows a tested design instead of guessing.</p></div>
-        <div class="roadmap-steps">
-          <div class="roadmap-step current"><span>NOW / PROTOTYPE</span><h3>Complete and freeze the prototype</h3><p>All seven domains in one clickable prototype, tested hands-on by the owner, then frozen as the reference.</p></div>
-          <div class="roadmap-step"><span>NEXT / PRODUCTION BUILD</span><h3>Secure foundation, Starter first</h3><p>The production platform is built on the frozen design: one foundation for every edition, with the Starter modules released first.</p></div>
-          <div class="roadmap-step"><span>LATER / CLOSED BETA</span><h3>Industry experts, then release</h3><p>A closed beta with apparel industry experts, then controlled commercial availability after the applicable approvals.</p></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer-grid">
-      <div class="footer-left">
-        <div class="footer-brand"><img src="assets/apx-oms-mark.svg" alt="" width="36" height="36"><strong>APX-OMS</strong></div>
-        <p>Operations, optimized.</p>
-        <div class="footer-owner">
-          <span class="footer-owner-label">PROJECT OWNER</span>
-          <strong>Chamila T. Gamage</strong>
-          <a href="https://www.linkedin.com/in/chamila-t-gamage/" target="_blank" rel="noopener noreferrer me" aria-label="Chamila T. Gamage — LinkedIn profile">View LinkedIn profile ↗</a>
-        </div>
-      </div>
-      <div class="footer-right">
-        <span>MODULAR APPAREL ENTERPRISE PLATFORM</span>
-        <p>In active development. Not a production or commercial-availability announcement.</p>
-        <a href="#top">Back to top ↑</a>
-      </div>
+    <div class="hero-stack" aria-hidden="true">
+      <div class="frame hs hs-back"><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · line plan</span></div><img src="assets/screens/line-plan.webp" alt="" width="2049" height="1108" decoding="async"></div>
+      <div class="frame hs hs-mid"><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · line tv</span></div><img src="assets/screens/line-tv.webp" alt="" width="2049" height="1108" decoding="async"></div>
+      <div class="frame hs hs-front"><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · control center</span></div><img src="assets/screens/control-center.webp" alt="" width="2049" height="1108" decoding="async"></div>
+      <div class="hero-chip chip-a"><b>OTIF</b><span>100%</span></div>
+      <div class="hero-chip chip-b"><b>Line L04</b><span>100% loaded</span></div>
+      <div class="hero-chip chip-c"><b>Cut kit</b><span>3 blocked</span></div>
     </div>
-  </footer>
+  </div>
+</section>
+
+<!-- Numbers that count up once they are on screen. -->
+<section class="ribbon" aria-label="Where the prototype stands">
+  <div class="wrap ribbon-grid">
+    <div><b class="count" data-to="7">7</b><span>domains running in the prototype</span></div>
+    <div><b class="count" data-to="106">106</b><span>automated test pages, all passing</span></div>
+    <div><b class="count" data-to="1290" data-plus>1,290+</b><span>guided test steps walked per build</span></div>
+    <div><b class="count" data-to="24">24</b><span>real screens on this page</span></div>
+  </div>
+</section>
+
+<!-- Moving strip: the breadth of the prototype at a glance. -->
+<section class="strip" aria-label="Screens from the prototype">
+  <div class="strip-row row-a"><div class="strip-track"><img src="assets/screens/line-plan.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/allocation.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/buyer-pos.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/material-requirements.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cutting.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/finishing.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/inspections.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/export-documents.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/control-center.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboards.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/order-profit.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/packages.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/line-plan.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/allocation.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/buyer-pos.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/material-requirements.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cutting.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/finishing.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/inspections.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/export-documents.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/control-center.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboards.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/order-profit.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/packages.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"></div></div>
+  <div class="strip-row row-b"><div class="strip-track"><img src="assets/screens/capacity.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/time-action.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/sales-order.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cut-kit.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/sewing.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/line-tv.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboard-quality.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dispatch.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cc-planning.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboard-production.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/reports.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/onboard-wizard.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/capacity.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/time-action.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/sales-order.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cut-kit.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/sewing.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/line-tv.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboard-quality.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dispatch.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/cc-planning.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/dashboard-production.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/reports.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"><img src="assets/screens/onboard-wizard.webp" alt="" width="2049" height="1108" loading="lazy" decoding="async"></div></div>
+</section>
+
+<!-- Story: one order from PO to margin; the screen stays pinned while the steps scroll. -->
+<section class="section story" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="head reveal"><h2 id="story-title">Eight hand-offs. <span>No spreadsheets in between.</span></h2></div>
+    <div class="story-grid">
+      <div class="story-pin" aria-hidden="true">
+        <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><div class="story-pics"><img src="assets/screens/buyer-pos.webp" alt="" width="2049" height="1108" data-i="0" class="on" loading="lazy" decoding="async"><img src="assets/screens/sales-order.webp" alt="" width="2049" height="1108" data-i="1" class="" loading="lazy" decoding="async"><img src="assets/screens/line-plan.webp" alt="" width="2049" height="1108" data-i="2" class="" loading="lazy" decoding="async"><img src="assets/screens/cut-kit.webp" alt="" width="2049" height="1108" data-i="3" class="" loading="lazy" decoding="async"><img src="assets/screens/line-tv.webp" alt="" width="2049" height="1108" data-i="4" class="" loading="lazy" decoding="async"><img src="assets/screens/inspections.webp" alt="" width="2049" height="1108" data-i="5" class="" loading="lazy" decoding="async"><img src="assets/screens/dispatch.webp" alt="" width="2049" height="1108" data-i="6" class="" loading="lazy" decoding="async"><img src="assets/screens/order-profit.webp" alt="" width="2049" height="1108" data-i="7" class="" loading="lazy" decoding="async"></div></div>
+        <div class="story-dots"><i data-i="0"></i><i data-i="1"></i><i data-i="2"></i><i data-i="3"></i><i data-i="4"></i><i data-i="5"></i><i data-i="6"></i><i data-i="7"></i></div>
+      </div>
+      <ol class="story-steps"><li class="story-step" data-i="0"><span class="story-no">01</span><h3>Checked before anyone types a number.</h3><p>The buyer’s PO is read against the style, sizes, prices and dates. Anything wrong is stopped and sent back to the buyer. Nobody quietly “fixes” a buyer document.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/buyer-pos.webp" alt="Checked before anyone types a number." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="1"><span class="story-no">02</span><h3>One record from PO to ship date.</h3><p>Sizes, colours, ship mode, costing and margin sit on one sales order, with every approval on it: who asked, who approved, when.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/sales-order.webp" alt="One record from PO to ship date." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="2"><span class="story-no">03</span><h3>A line plan the whole factory works to.</h3><p>Merchandising asks for lines, IE shortlists them, planning loads them. Once approved, the plan drives time &amp; action, materials and cutting.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/line-plan.webp" alt="A line plan the whole factory works to." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="3"><span class="story-no">04</span><h3>No cut without a full kit.</h3><p>Fabric in-house and released, trims counted, approvals in. Shortfalls show weeks ahead, not on the morning of the cut.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/cut-kit.webp" alt="No cut without a full kit." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="4"><span class="story-no">05</span><h3>Every line knows its numbers, every hour.</h3><p>Output against target, efficiency and DHU on the line’s own screen, so the supervisor fixes the hour while it is still running.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/line-tv.webp" alt="Every line knows its numbers, every hour." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="5"><span class="story-no">06</span><h3>Defects logged where they happen.</h3><p>Roving, end-line and final audit against the AQL plan. A failed audit holds the cartons until it is cleared.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/inspections.webp" alt="Defects logged where they happen." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="6"><span class="story-no">07</span><h3>Out of the gate, on time, on paper.</h3><p>Packing list, invoice, release check and gate pass. What left, when, and against which commitment.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/dispatch.webp" alt="Out of the gate, on time, on paper." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li><li class="story-step" data-i="7"><span class="story-no">08</span><h3>Quoted against actual, line by line.</h3><p>Material, making and overheads against the cost sheet, so the next quote is better than the last.</p><div class="story-inline"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms</span></div><img src="assets/screens/order-profit.webp" alt="Quoted against actual, line by line." width="2049" height="1108" loading="lazy" decoding="async"></div></div></li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- Screen showcase: one screen at a time, by area, playing on its own. -->
+<section class="section showcase-section" id="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <div class="head head-dark reveal"><h2 id="screens-title">Real screens. <span>Running code.</span></h2>
+    <p class="head-lede">Working prototype, built in code. Buyers, factories and numbers are fictional.</p></div>
+    <div class="showcase" tabindex="0" aria-roledescription="carousel" aria-label="Prototype screens">
+      <div class="sc-tabs" role="tablist" aria-label="Areas"><button class="sc-tab" type="button" role="tab" data-go="0" aria-selected="true">Planning</button><button class="sc-tab" type="button" role="tab" data-go="4" aria-selected="false">Orders</button><button class="sc-tab" type="button" role="tab" data-go="6" aria-selected="false">Materials</button><button class="sc-tab" type="button" role="tab" data-go="8" aria-selected="false">Production</button><button class="sc-tab" type="button" role="tab" data-go="12" aria-selected="false">Quality</button><button class="sc-tab" type="button" role="tab" data-go="14" aria-selected="false">Shipping</button><button class="sc-tab" type="button" role="tab" data-go="16" aria-selected="false">Insights</button><button class="sc-tab" type="button" role="tab" data-go="22" aria-selected="false">APX platform</button></div>
+      <div class="sc-stage">
+        <button class="sc-arrow prev" type="button" aria-label="Previous screen">‹</button>
+        <div class="sc-track"><figure class="sc-slide" data-area="Planning" aria-roledescription="slide" aria-label="1 of 24: Line plan"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · line plan</span></div><img src="assets/screens/line-plan.webp" alt="Line plan screen from the APX_OMS prototype" width="2049" height="1108" decoding="async"></div><figcaption><b>Line plan</b><span>Loading for every sewing line, week by week. Late strips, tight weeks and kits not ready show up before they hit ex-factory.</span></figcaption></figure><figure class="sc-slide" data-area="Planning" aria-roledescription="slide" aria-label="2 of 24: Capacity"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · capacity</span></div><img src="assets/screens/capacity.webp" alt="Capacity screen from the APX_OMS prototype" width="2049" height="1108" decoding="async"></div><figcaption><b>Capacity</b><span>Minutes available against minutes booked, line by line and week by week.</span></figcaption></figure><figure class="sc-slide" data-area="Planning" aria-roledescription="slide" aria-label="3 of 24: Allocation to factories"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · allocation to factories</span></div><img src="assets/screens/allocation.webp" alt="Allocation to factories screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Allocation to factories</b><span>Planning decides which factory makes each order, with load against capacity on the same page.</span></figcaption></figure><figure class="sc-slide" data-area="Planning" aria-roledescription="slide" aria-label="4 of 24: Time &amp; action"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · time &amp; action</span></div><img src="assets/screens/time-action.webp" alt="Time &amp; action screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Time &amp; action</b><span>Every order line on its critical path: what is late, what is due, who owns it.</span></figcaption></figure><figure class="sc-slide" data-area="Orders" aria-roledescription="slide" aria-label="5 of 24: Buyer POs"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · buyer pos</span></div><img src="assets/screens/buyer-pos.webp" alt="Buyer POs screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Buyer POs</b><span>Every buyer PO checked on arrival. A wrong document is stopped and queried, never quietly fixed.</span></figcaption></figure><figure class="sc-slide" data-area="Orders" aria-roledescription="slide" aria-label="6 of 24: Sales order"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · sales order</span></div><img src="assets/screens/sales-order.webp" alt="Sales order screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Sales order</b><span>Buyer PO to sales order on one record: sizes, ship mode, margin, line plan and every approval.</span></figcaption></figure><figure class="sc-slide" data-area="Materials" aria-roledescription="slide" aria-label="7 of 24: Material requirements"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · material requirements</span></div><img src="assets/screens/material-requirements.webp" alt="Material requirements screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Material requirements</b><span>Fabric and trims needed per order line: what is covered, what is short, what lands late.</span></figcaption></figure><figure class="sc-slide" data-area="Materials" aria-roledescription="slide" aria-label="8 of 24: Cut kit"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · cut kit</span></div><img src="assets/screens/cut-kit.webp" alt="Cut kit screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Cut kit</b><span>Fabric, trims and approvals checked before an order reaches the cutting table.</span></figcaption></figure><figure class="sc-slide" data-area="Production" aria-roledescription="slide" aria-label="9 of 24: Cutting &amp; bundles"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · cutting &amp; bundles</span></div><img src="assets/screens/cutting.webp" alt="Cutting &amp; bundles screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Cutting &amp; bundles</b><span>Lays, cut bank and consumption, from the marker to the bundle ticket.</span></figcaption></figure><figure class="sc-slide" data-area="Production" aria-roledescription="slide" aria-label="10 of 24: Sewing"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · sewing</span></div><img src="assets/screens/sewing.webp" alt="Sewing screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Sewing</b><span>Hour by hour per line: output, rejects, operators and efficiency.</span></figcaption></figure><figure class="sc-slide" data-area="Production" aria-roledescription="slide" aria-label="11 of 24: Finishing &amp; packing"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · finishing &amp; packing</span></div><img src="assets/screens/finishing.webp" alt="Finishing &amp; packing screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Finishing &amp; packing</b><span>Thread cutting, checking, pressing and packing, carton by carton.</span></figcaption></figure><figure class="sc-slide" data-area="Production" aria-roledescription="slide" aria-label="12 of 24: Line TV"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · line tv</span></div><img src="assets/screens/line-tv.webp" alt="Line TV screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Line TV</b><span>Output against the hourly target, efficiency and DHU, on the line’s own screen.</span></figcaption></figure><figure class="sc-slide" data-area="Quality" aria-roledescription="slide" aria-label="13 of 24: Inspections"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · inspections</span></div><img src="assets/screens/inspections.webp" alt="Inspections screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Inspections</b><span>Roving, end-line and measurement checks, with defects logged where they happen.</span></figcaption></figure><figure class="sc-slide" data-area="Quality" aria-roledescription="slide" aria-label="14 of 24: Quality dashboard"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · quality dashboard</span></div><img src="assets/screens/dashboard-quality.webp" alt="Quality dashboard screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Quality dashboard</b><span>DHU, first pass, final audit pass rate and corrective actions against target.</span></figcaption></figure><figure class="sc-slide" data-area="Shipping" aria-roledescription="slide" aria-label="15 of 24: Export documents"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · export documents</span></div><img src="assets/screens/export-documents.webp" alt="Export documents screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Export documents</b><span>Packing list, commercial invoice and release checks for every shipment.</span></figcaption></figure><figure class="sc-slide" data-area="Shipping" aria-roledescription="slide" aria-label="16 of 24: Dispatch &amp; gate passes"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · dispatch &amp; gate passes</span></div><img src="assets/screens/dispatch.webp" alt="Dispatch &amp; gate passes screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Dispatch &amp; gate passes</b><span>What leaves the gate, on which pass, and whether it went on time.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="17 of 24: Control Center"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · control center</span></div><img src="assets/screens/control-center.webp" alt="Control Center screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Control Center</b><span>The factory manager’s morning: on-time in full, efficiency, DHU and open orders.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="18 of 24: Control Center · planning"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · control center · planning</span></div><img src="assets/screens/cc-planning.webp" alt="Control Center · planning screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Control Center · planning</b><span>The same page for the planning manager: shortages, line loading, orders at risk.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="19 of 24: Delivery dashboard"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · delivery dashboard</span></div><img src="assets/screens/dashboards.webp" alt="Delivery dashboard screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Delivery dashboard</b><span>On time in full, fulfilment and lost sales, each with its period and target.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="20 of 24: Production dashboard"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · production dashboard</span></div><img src="assets/screens/dashboard-production.webp" alt="Production dashboard screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Production dashboard</b><span>Output, efficiency, lost time and WIP for the period you pick.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="21 of 24: Order profit"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · order profit</span></div><img src="assets/screens/order-profit.webp" alt="Order profit screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Order profit</b><span>Quoted against actual for every order line: material, making and margin.</span></figcaption></figure><figure class="sc-slide" data-area="Insights" aria-roledescription="slide" aria-label="22 of 24: Reports"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · reports</span></div><img src="assets/screens/reports.webp" alt="Reports screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Reports</b><span>Order book, cut to ship, delivery performance and more, ready to run or export.</span></figcaption></figure><figure class="sc-slide" data-area="APX platform" aria-roledescription="slide" aria-label="23 of 24: Packages"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · packages</span></div><img src="assets/screens/packages.webp" alt="Packages screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Packages</b><span>Our own side of the system: editions and add-ons per site.</span></figcaption></figure><figure class="sc-slide" data-area="APX platform" aria-roledescription="slide" aria-label="24 of 24: Onboarding"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · onboarding</span></div><img src="assets/screens/onboard-wizard.webp" alt="Onboarding screen from the APX_OMS prototype" width="2049" height="1108" loading="lazy" decoding="async"></div><figcaption><b>Onboarding</b><span>A new company set up step by step: company, address, package and its first admin.</span></figcaption></figure></div>
+        <button class="sc-arrow next" type="button" aria-label="Next screen">›</button>
+      </div>
+      <div class="sc-foot"><span class="sc-count">1 / 24</span><span class="sc-progress"><i></i></span><button class="sc-play" type="button" aria-pressed="true">Pause</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- Roles: each desk gets its own starting point. -->
+<section class="section roles" id="roles" aria-labelledby="roles-title">
+  <div class="wrap roles-grid">
+    <div class="head reveal"><h2 id="roles-title">Every desk sees <span>its own work first.</span></h2>
+    <div class="roles-shot"><div class="frame "><div class="frame-bar"><i></i><i></i><i></i><span>apx_oms · control center · planning</span></div><img src="assets/screens/cc-planning.webp" alt="Control Center as the planning manager sees it" width="2049" height="1108" loading="lazy" decoding="async"></div></div></div>
+    <div class="role-list"><article class="role reveal" style="--d:0ms"><h3>Merchandiser</h3><p>Orders, T&amp;A and buyer approvals in one place. Knows what is late before the buyer asks.</p></article><article class="role reveal" style="--d:70ms"><h3>Planner</h3><p>Line plan, capacity and allocation. Loads lines on real minutes, not guesswork.</p></article><article class="role reveal" style="--d:140ms"><h3>Store &amp; purchasing</h3><p>Requirements, receipts and cut kits. Buys what the plan needs, when it needs it.</p></article><article class="role reveal" style="--d:210ms"><h3>Line supervisor</h3><p>Hourly output, operators and lost time on the line’s own screen.</p></article><article class="role reveal" style="--d:280ms"><h3>Quality</h3><p>Inspections, DHU, holds and final audit, with the evidence kept.</p></article><article class="role reveal" style="--d:350ms"><h3>Factory manager</h3><p>Control Center: the numbers that matter, each against your own targets.</p></article></div>
+  </div>
+</section>
+
+<!-- Domains: the seven parts of the system. -->
+<section class="section domains" id="domains" aria-labelledby="domains-title">
+  <div class="wrap">
+    <div class="head reveal"><h2 id="domains-title">Seven domains. <span>One set of records.</span></h2></div>
+    <div class="domain-grid"><article class="domain reveal" style="--d:0ms"><span class="domain-no">01</span><h3>ERP</h3><p>Orders, materials, stores and the records everything else stands on.</p></article><article class="domain reveal" style="--d:60ms"><span class="domain-no">02</span><h3>PLM</h3><p>Styles, colourways, BOMs, operations and SMV, released under revision control.</p></article><article class="domain reveal" style="--d:120ms"><span class="domain-no">03</span><h3>APS / PPC</h3><p>Allocation, capacity, line plan and time &amp; action.</p></article><article class="domain reveal" style="--d:180ms"><span class="domain-no">04</span><h3>MES</h3><p>Cutting, sewing, finishing, line TV and shop-floor devices.</p></article><article class="domain reveal" style="--d:240ms"><span class="domain-no">05</span><h3>CRM</h3><p>Buyers, brands, enquiries, quotations and claims.</p></article><article class="domain reveal" style="--d:300ms"><span class="domain-no">06</span><h3>HRM</h3><p>People, attendance, skills and pay rules for the floor.</p></article><article class="domain reveal" style="--d:360ms"><span class="domain-no">07</span><h3>Finance</h3><p>Invoices, payments, costing, period close and order profit.</p></article></div>
+  </div>
+</section>
+
+<!-- Under the hood: the engine, the design system and the companion. -->
+<section class="section stack" id="inside" aria-labelledby="inside-title">
+  <div class="wrap">
+    <div class="head head-dark reveal"><h2 id="inside-title">APX_OMS runs on AXR. <span>Designed with ADX. ELYA at your side.</span></h2></div>
+    <div class="stack-grid"><article class="stack-card reveal" style="--d:0ms"><div class="stack-top"><b class="stack-name">AXR</b><span class="stack-state">Running in the prototype</span></div><p class="stack-full">APX eXecution Runtime</p><h3>The engine</h3><p>Every record, duty check, approval and change runs through one core. Each action checks the person’s duty, every approval leaves a trail, and builds are signed: the system checks its own files before it allows a privileged change.</p></article><article class="stack-card reveal" style="--d:90ms"><div class="stack-top"><b class="stack-name">ADX</b><span class="stack-state">Running in the prototype</span></div><p class="stack-full">APX Design eXperience</p><h3>The design system</h3><p>Every screen is built from the same page templates and parts, so a planner and a QC auditor find things in the same place. Machine checks on every build: popup sizes, aligned rows, tables that keep their columns, pages that fit a laptop screen.</p></article><article class="stack-card reveal" style="--d:180ms"><div class="stack-top"><b class="stack-name">ELYA</b><span class="stack-state soon">Coming in a later round</span></div><p class="stack-full">Your companion</p><h3>The personal assistant</h3><p>Ask in plain words: where an order stands, why a strip is late, what is waiting for you today. ELYA answers from your own records and only shows what your duties let you see.</p></article></div>
+  </div>
+</section>
+
+<!-- Principles: how it is built. -->
+<section class="section principles" aria-labelledby="principles-title">
+  <div class="wrap principles-grid">
+    <div class="head head-dark reveal"><h2 id="principles-title">Rules the floor <span>already lives by.</span></h2></div>
+    <ul class="principle-list"><li class="reveal" style="--d:0ms"><b>One plan drives all</b><span>The approved line plan feeds T&amp;A, materials and cutting. Departments ask; planning changes it.</span></li><li class="reveal" style="--d:80ms"><b>The buyer’s document is the truth</b><span>Wrong documents are stopped and queried, never corrected behind the buyer’s back.</span></li><li class="reveal" style="--d:160ms"><b>Duties, not titles</b><span>Every action checks a duty. Small factories and big groups set it up their own way.</span></li><li class="reveal" style="--d:240ms"><b>Every approval leaves a trail</b><span>Who asked, who approved, why. Changes are kept, not overwritten.</span></li><li class="reveal" style="--d:320ms"><b>Your factory, your settings</b><span>Targets, windows and limits are company settings, not hard-coded numbers.</span></li></ul>
+  </div>
+</section>
+
+<!-- Roadmap: the line fills as it scrolls into view. -->
+<section class="section roadmap" id="roadmap" aria-labelledby="roadmap-title">
+  <div class="wrap">
+    <div class="head reveal"><h2 id="roadmap-title">Prototype now. <span>Production next.</span></h2></div>
+    <ol class="road reveal">
+      <li class="now"><span class="road-tag">Now</span><h3>Finish and freeze the prototype</h3><p>All seven domains, tested hands-on, then frozen as the reference build.</p></li>
+      <li><span class="road-tag">Next</span><h3>Starter goes first</h3><p>Cut to ship for a single factory, on one secure base that every edition shares.</p></li>
+      <li><span class="road-tag">Later</span><h3>Closed beta, then release</h3><p>Apparel industry experts run it on real orders before general release.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand"><span class="mark"><img src="assets/apx-mark.svg" alt="" width="26" height="26"></span><span><strong>APX_OMS</strong><small>Advanced Planning matriX · Operations Management Suite</small></span></div>
+    <div class="footer-owner"><span>Project owner</span><strong>Chamila T. Gamage</strong><a href="https://www.linkedin.com/in/chamila-t-gamage/" rel="noopener">LinkedIn profile ↗</a></div>
+    <div class="footer-right"><span>In active development. Not a production or commercial-availability announcement.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
 </body>
 </html>
