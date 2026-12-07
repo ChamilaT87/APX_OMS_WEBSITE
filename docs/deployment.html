@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deployment | APX_OMS</title>
+<meta name="description" content="Where APX_OMS will run at release: on your own server, in your own cloud account, or hosted by us. One database per organisation, never shared with another company.">
+<meta name="author" content="Chamila T. Gamage">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#021a30">
+
+<link rel="canonical" href="https://chamilat87.github.io/APX_OMS_WEBSITE/deployment.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="APX_OMS">
+<meta property="og:title" content="Deployment | APX_OMS">
+<meta property="og:description" content="Where APX_OMS will run at release: on your own server, in your own cloud account, or hosted by us. One database per organisation, never shared with another company.">
+<meta property="og:url" content="https://chamilat87.github.io/APX_OMS_WEBSITE/deployment.html">
+<meta property="og:image" content="https://chamilat87.github.io/APX_OMS_WEBSITE/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="APX_OMS: buyer PO to shipped carton. One record. Every hand-off checked.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/apx-mark.svg">
+<link rel="preload" href="fonts/InstrumentSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+/* Theme: light is the default. A dark choice made with the header button is
+   remembered on this device only (localStorage); nothing is sent anywhere. */
+try{if(localStorage.getItem('apx-theme')==='dark'){document.documentElement.dataset.theme='dark'}}catch(e){}
+</script>
+<script src="site.js" defer></script>
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="APX_OMS home"><img src="assets/apx-mark.svg" alt="" width="28" height="28"><strong>APX_OMS</strong></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="problems.html">Problems</a><a href="product.html">Product</a><a href="platform.html">Platform</a><a href="editions.html">Editions</a><a href="deployment.html" aria-current="page">Deployment</a><a href="trust.html">Trust</a><a href="stage.html">Stage</a><a href="about.html">About</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" title="Dark theme"><span class="sr">Dark theme</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+      <a class="nav-cta" href="about.html#contact">Talk to us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Your server or ours.</h1>
+    <p>At release, every edition runs in any of three places. Your data stays in your own database in all three.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="cards3">
+      <article class="card">
+        <h2>On your premises</h2>
+        <p class="for">Your Linux server, in your building.</p>
+        <p>You hold the server and the data. We deliver signed updates, so you can tell each one came from us.</p>
+      </article>
+      <article class="card">
+        <h2>Your own cloud</h2>
+        <p class="for">An account you already own.</p>
+        <p>The same software in your own cloud account. Your company holds the account and the data; we help you set it up.</p>
+      </article>
+      <article class="card dark">
+        <h2>Hosted by us</h2>
+        <p class="for">We run it; you use it.</p>
+        <p>Your organisation gets its own database, never shared with another company. A large group can have its own server.</p>
+      </article>
+    </div>
+    <p class="shot-note">The provider for our hosted option is not chosen yet. All three options follow the closed beta.</p>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="same-title">
+  <div class="wrap block-grid">
+    <div class="block-head"><h2 id="same-title">The same in every place.</h2><p class="head-lede">Planned for the production build, whichever option you pick.</p></div>
+    <ul class="features">
+      <li><h3><span class="name">One database per organisation</span></h3><p>Never shared between organisations. Inside it, each company's rows are kept apart by row security.</p></li>
+      <li><h3><span class="name">Each area reaches only its own data</span></h3><p>The database is split by business function; each function's account reaches only what it must.</p></li>
+      <li><h3><span class="name">Continuous backups</span></h3><p>The database is backed up continuously, so it can be restored to a point in time.</p></li>
+      <li><h3><span class="name">Old records kept, out of the way</span></h3><p>Closed orders move to read-only storage over time and are archived after a year, kept for the legal retention period your company sets.</p></li>
+      <li><h3><span class="name">A server sized with you</span></h3><p>We size the server from your sites, lines and users before you start.</p></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/apx-mark.svg" alt="" width="28" height="28"><strong>APX_OMS</strong></a>
+      <p>Apparel operations software, from the buyer's PO to the shipped carton.</p>
+      <p class="footer-stage"><b>Working prototype.</b> Not for sale yet. Every screen shows fictional "Example" data.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <div><h2>Product</h2><a href="problems.html">Problems we solve</a><a href="product.html">What it does</a><a href="platform.html">Platform</a><a href="editions.html">Editions</a></div>
+      <div><h2>Running it</h2><a href="deployment.html">Deployment</a><a href="trust.html">Security and trust</a><a href="stage.html">Stage and roadmap</a></div>
+      <div><h2>Company</h2><a href="about.html">About</a><a href="about.html#partners">Design partners</a><a href="about.html#contact">Talk to us</a><a href="trust.html#privacy">Privacy</a></div>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>APX_OMS is a working name, pending trademark clearance. This site sets no cookies and runs no tracking. <a href="trust.html#privacy">Privacy note</a>.</p>
+    <p>Last updated 7 Dec 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
