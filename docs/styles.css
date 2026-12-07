@@ -394,3 +394,106 @@ html[data-theme="dark"] .contact-box{background:#0e3150}
 .footer{border-top:1px solid rgba(255,255,255,.1)}
 .block-grid>.block-head{margin-bottom:0}
 @media (max-width:1100px){.block-grid{gap:24px}}
+
+/* ---------- Owner copy v1 (8 Dec 2026): parts for the new page structure ---------- */
+.hero-lede{margin-bottom:14px}
+.hero-sub{margin:0 0 30px;font-size:19px;font-weight:600;color:#fff}
+.head .head-lede+.head-lede,.running-col .head-lede+.head-lede,.partners-inner .head-lede+.head-lede{margin-top:12px}
+.page-head p+p{margin-top:12px}
+.eyebrow{margin:0 0 12px;font-size:15px;font-weight:650;letter-spacing:.02em;color:var(--blue)}
+.fine{margin:28px 0 0;font-size:14px;color:var(--faint)}
+.fine.on-dark,.partners-cta .fine{color:#a9bfd5}
+.partners-cta .fine{margin-top:40px}
+.more-tight{margin:26px 0 0}
+.body-muted{color:var(--muted)}
+.list-title{margin:0 0 6px;font-size:15px;font-weight:650;font-stretch:100%;letter-spacing:0;color:var(--faint)}
+.link-row{display:flex;flex-wrap:wrap;gap:14px 36px;margin:36px 0 0}
+.link-row.on-dark a{color:#bfe0ff}.link-row.on-dark a:hover{color:#fff}
+.tag-line{margin:20px 0 0}
+.strong-note{color:#fff!important;font-weight:600}
+
+/* Home: alternate paper and card stages. */
+.home .areas{background:var(--card)}
+.tech{background:var(--paper)}
+.stage-home{background:var(--card)}
+.alt-paper{background:var(--paper)}
+
+/* Area grid cells that are not links (home areas, platform settings, modules). */
+.area-grid .cell{height:100%;padding:26px 24px}
+.area-grid .cell p{margin:0;color:var(--muted);font-size:16px}
+.area-grid li.span2{grid-column:span 2}
+.area-grid.cols3{grid-template-columns:repeat(3,1fr)}
+.area-base a{justify-content:space-between}
+.area-base .link{color:#bfe0ff;font-size:16px}
+
+/* Nine business functions in three columns. */
+.role-list.cols3{grid-template-columns:repeat(3,1fr)}
+
+/* Ticks in two columns (configuration list, platform capabilities). */
+.ticks.cols2{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:0}
+
+/* Features: the line under a product name (its plain description). */
+.features p.sub{margin:0 0 4px;color:var(--ink);font-weight:600}
+.sticky-shot{position:sticky;top:calc(var(--top) + 24px)}
+.list-lead{margin:10px 0 6px!important;font-weight:650;color:var(--ink)!important}
+.card.dark .list-lead{color:#fff!important}
+.card-foot{margin:16px 0 0!important;font-size:15px!important}
+
+/* Industry challenges: numbered ledger, challenge left, the APX_OMS answer right. */
+.ledger-no{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--faint);font-variant-numeric:tabular-nums}
+.ledger .ledger-title{margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:650;font-stretch:84%;line-height:1.15}
+.ledger-numbered .ledger-answer{align-self:end}
+.ledger-numbered .ledger-answer p{margin:0;color:var(--ink)}
+
+/* Statements with more than one supporting line. */
+.statement small+small{margin-top:10px}
+.statement small{max-width:44em}
+
+/* Gallery note under the carousel. */
+.gallery-note{margin:22px 0 0;text-align:center;color:#a9bfd5;font-size:14px}
+
+/* Roadmap: current status ribbon. */
+.ribbon-title{margin:0;padding:44px 0 6px;font-size:clamp(26px,3vw,36px);font-weight:700;font-stretch:84%}
+.ribbon b.ribbon-word{font-size:30px;line-height:1.1}
+.ribbon-notes{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px;padding:4px 0 36px;border-top:1px solid var(--rule)}
+.ribbon-notes p{margin:16px 0 0;font-size:15px;color:var(--muted)}
+.track-4{grid-template-columns:repeat(4,1fr)}
+.track li p+p{margin-top:10px}
+.track li{padding-right:28px}
+
+/* Numbered steps (before the closed beta, development philosophy). */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 32px;counter-reset:step}
+.steps li{counter-increment:step;padding:20px 0 16px;border-top:3px solid var(--rule)}
+.steps li::before{content:counter(step,decimal-leading-zero);display:block;margin-bottom:10px;font-size:15px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.steps h3{margin:0 0 6px;font-size:20px;font-weight:650;font-stretch:90%}
+.steps p{margin:0;color:var(--muted);font-size:16px}
+.steps-5{grid-template-columns:repeat(5,1fr);gap:8px 24px}
+
+/* About: vision beside the contact box. */
+.vision{align-self:center}
+.vision-lead{margin:0;font-size:clamp(24px,2.4vw,30px);font-weight:650;font-stretch:84%;line-height:1.2;letter-spacing:-.015em}
+.vision-lines{list-style:none;margin:22px 0 0;padding:0}
+.vision-lines li{padding:10px 0;border-top:1px solid var(--rule);font-weight:600}
+
+/* Footer: brand, then Product, Company and Development Status. */
+.footer-grid{grid-template-columns:minmax(0,.8fr) minmax(0,2fr)}
+.footer-expand{color:#fff}
+.footer-status p{margin:0 0 10px;max-width:22em}
+
+@media (max-width:1100px){
+  .area-grid.cols3,.role-list.cols3{grid-template-columns:repeat(2,1fr)}
+  .track-4{grid-template-columns:1fr 1fr;row-gap:28px}
+  .steps,.steps-5{grid-template-columns:1fr 1fr}
+  .sticky-shot{position:static}
+  .ledger-numbered .ledger-answer{align-self:start}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .area-grid li.span2{grid-column:auto}
+  .area-grid.cols3,.role-list.cols3{grid-template-columns:1fr}
+  .ticks.cols2{grid-template-columns:1fr}
+  .track-4,.steps,.steps-5,.ribbon-notes{grid-template-columns:1fr}
+  .footer-status{grid-column:1 / -1}
+  .link-row{gap:14px 24px}
+}
+.card h3 .tag{font-size:14px;font-stretch:100%;letter-spacing:0}
