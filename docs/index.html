@@ -47,12 +47,12 @@
   .photo { position: relative; padding: 12px; } .photo img { border-radius: 50%; width: 100%; } .photo svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   .photo circle { fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-dasharray: 5 3.2; stroke-linecap: round; transform-origin: center; animation: turn 90s linear infinite; } @keyframes turn { to { transform: rotate(360deg); } }
 
-  /* The career as a line plan: one column per year, 2012 to 2027 */
+  /* The career as a line plan: one column per year, 2012 to 2027, the latest job on top */
   .plan { position: relative; margin-top: 26px; display: grid; grid-template-columns: repeat(16, 1fr); grid-auto-rows: 28px; row-gap: 4px; background: repeating-linear-gradient(90deg, #ffffff1c 0 1px, transparent 1px calc(100%/16)); border-bottom: 1px solid var(--line); padding-bottom: 8px; }
   .plan i { font-style: normal; font-size: 12.5px; color: var(--sky); padding: 4px 0 0 8px; font-variant-numeric: tabular-nums; }
   .s { display: flex; align-items: center; gap: 10px; white-space: nowrap; overflow: hidden; border-radius: 6px; padding: 0 10px; font-size: 13px; font-weight: 700; color: #10202f; text-decoration: none; transition: filter .15s; } .s span { font-weight: 450; } .s:hover { filter: brightness(1.1); }
-  .s1 { grid-area: 2/1/3/5; background: #8fb4dc; } .s2 { grid-area: 3/5/4/11; background: #b9cfe6; } .s3 { grid-area: 4/11/5/14; background: #ecd3a6; } .s4 { grid-area: 5/14/6/16; background: var(--gold); } .s5 { grid-area: 5/16/6/17; border: 1.5px dashed var(--gold); color: var(--gold); padding: 0 8px; justify-content: center; }
-  .go .s { animation: load .7s var(--ease) backwards; } .go .s2 { animation-delay: .35s; } .go .s3 { animation-delay: .7s; } .go .s4 { animation-delay: 1.05s; } .go .s5 { animation-delay: 1.5s; } @keyframes load { from { clip-path: inset(0 100% 0 0 round 6px); } to { clip-path: inset(0 0 0 0 round 6px); } }
+  .s1 { grid-area: 5/1/6/5; background: #8fb4dc; } .s2 { grid-area: 4/5/5/11; background: #b9cfe6; } .s3 { grid-area: 3/11/4/14; background: #ecd3a6; } .s4 { grid-area: 2/14/3/16; background: var(--gold); } .s5 { grid-area: 2/16/3/17; border: 1.5px dashed var(--gold); color: var(--gold); padding: 0 8px; justify-content: center; }
+  .go .s { animation: load .7s var(--ease) backwards; } .s .y { display: none; } .go .s3 { animation-delay: .35s; } .go .s2 { animation-delay: .7s; } .go .s1 { animation-delay: 1.05s; } .go .s5 { animation-delay: 1.5s; } @keyframes load { from { clip-path: inset(0 100% 0 0 round 6px); } to { clip-path: inset(0 0 0 0 round 6px); } }
 
   /* Results: each figure drawn as what it counts */
   .sec { padding-top: 44px; padding-bottom: 48px; }
@@ -105,7 +105,7 @@
   .up { opacity: 0; transform: translateY(18px); } .up.in { opacity: 1; transform: none; transition: opacity .6s var(--ease), transform .6s var(--ease); }
   @media (max-width: 900px) { .said { grid-template-columns: 1fr; gap: 18px; } .abt .w { grid-template-columns: 1fr; gap: 22px; } .abt img { max-width: 330px; } .arts { grid-template-columns: 1fr; gap: 14px; } .cols { gap: 8px; } .apx .w, .know { grid-template-columns: 1fr; gap: 40px; } .res { grid-template-columns: 1fr 1fr; gap: 26px 0; } .r, .r:first-child, .r:last-child { padding: 0 18px 0 0; border: 0; } .r.big { grid-column: 1/-1; padding: 0; } .who { grid-template-columns: 1fr 180px; gap: 28px; } .sec { padding-top: 40px; padding-bottom: 40px; }
     .thread { left: 6px; top: 30px; } .job { grid-template-columns: 1fr; gap: 6px; padding: 18px 0 18px 32px; } .job::before { left: 0; top: 24px; }
-    .plan { display: block; background: none; border: 0; } .plan i { display: none; } .s { height: 40px; margin-top: 6px; } .s5 { justify-content: flex-start; padding: 0 12px; } .s5::after { content: "from January 2027"; } }
+    .plan { display: block; background: none; border: 0; } .plan i { display: none; } .s { height: 40px; margin-top: 6px; } .s .y { display: inline; } .s .y:last-child { margin-left: auto; font-variant-numeric: tabular-nums; } .s5 { justify-content: flex-start; padding: 0 12px; } .s5::after { content: "from January 2027"; } }
   @media (max-width: 620px) { .tm { display: grid; grid-template-columns: 1fr 1fr; align-items: start; } .tm figure:first-child { grid-column: 1/-1; } .abt img { max-width: none; aspect-ratio: 1; } .abt dl { grid-template-columns: 1fr; gap: 10px; } .bar a:not(.me):not(.k) { display: none; } .hero { padding-top: 74px; } .who { grid-template-columns: 1fr; } .photo { order: -1; width: 148px; } .w { padding-left: 18px; padding-right: 18px; } .sk > div { grid-template-columns: 1fr; gap: 2px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
@@ -125,7 +125,7 @@
   </div>
   <div class="plan">
     <i>2012</i><i>13</i><i>14</i><i>15</i><i>2016</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>2022</i><i>23</i><i>24</i><i>2025</i><i>26</i><i>2027</i>
-    <a class="s s1" href="#qa">QA Executive <span>Jordan</span></a><a class="s s2" href="#planning">Head of Planning <span>Jordan</span></a><a class="s s3" href="#factory">Factory Manager <span>Jordan</span></a><a class="s s4" href="#ppc">Head of PPC</a><a class="s s5" href="#contact" title="Available from January 2027">Open</a>
+    <a class="s s4" href="#ppc">Head of PPC <span class="y">Thailand</span><span class="y">2025 to 2026</span></a><a class="s s3" href="#factory">Factory Manager <span>Jordan</span><span class="y">2022 to 2024</span></a><a class="s s2" href="#planning">Head of Planning <span>Jordan</span><span class="y">2016 to 2022</span></a><a class="s s1" href="#qa">QA Executive <span>Jordan</span><span class="y">2012 to 2016</span></a><a class="s s5" href="#contact" title="Available from January 2027">Open</a>
   </div>
 </div></header>
 
